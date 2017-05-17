@@ -16,3 +16,5 @@ IBL OpenGL: https://learnopengl.com/#!PBR/IBL/Diffuse-irradiance
 SSR: http://www.cse.chalmers.se/edu/year/2016/course/TDA361/Advanced%20Computer%20Graphics/Screen-space%20reflections.pdf
 
 Diffuse Pi: https://seblagarde.wordpress.com/2012/01/08/pi-or-not-to-pi-in-game-lighting-equation/
+
+Finally I know the where this wired PI come from: https://www.gamedev.net/topic/625981-lambert-and-the-division-by-pi/
