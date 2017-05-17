@@ -8,3 +8,9 @@ OpenGL including PBR https://learnopengl.com
 Excellent discussion about multi draw indirect in vulkan, including the cost of not applying it: https://forums.khronos.org/showthread.php/13109-Vulkan-(vs-)-MultiDrawIndirect
 
 Deferred Rendering, light pre-pass:https://www.slideshare.net/cagetu/light-prepass
+
+siggraph 2015: http://advances.realtimerendering.com/s2015/index.html
+
+IBL OpenGL: https://learnopengl.com/#!PBR/IBL/Diffuse-irradiance
+
+SSR: http://www.cse.chalmers.se/edu/year/2016/course/TDA361/Advanced%20Computer%20Graphics/Screen-space%20reflections.pdf
