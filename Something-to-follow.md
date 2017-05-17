@@ -14,3 +14,5 @@ siggraph 2015: http://advances.realtimerendering.com/s2015/index.html
 IBL OpenGL: https://learnopengl.com/#!PBR/IBL/Diffuse-irradiance
 
 SSR: http://www.cse.chalmers.se/edu/year/2016/course/TDA361/Advanced%20Computer%20Graphics/Screen-space%20reflections.pdf
+
+Diffuse Pi: https://seblagarde.wordpress.com/2012/01/08/pi-or-not-to-pi-in-game-lighting-equation/
