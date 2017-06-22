@@ -18,3 +18,5 @@ SSR: http://www.cse.chalmers.se/edu/year/2016/course/TDA361/Advanced%20Computer%
 Diffuse Pi: https://seblagarde.wordpress.com/2012/01/08/pi-or-not-to-pi-in-game-lighting-equation/
 
 Finally I know the where this wired PI come from: https://www.gamedev.net/topic/625981-lambert-and-the-division-by-pi/
+
+Top 10 dumb mistakes to avoid with C++ 11 smart pointers: http://www.acodersjourney.com/2016/05/top-10-dumb-mistakes-avoid-c-11-smart-pointers/
