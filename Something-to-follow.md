@@ -20,3 +20,5 @@ Diffuse Pi: https://seblagarde.wordpress.com/2012/01/08/pi-or-not-to-pi-in-game-
 Finally I know the where this wired PI come from: https://www.gamedev.net/topic/625981-lambert-and-the-division-by-pi/
 
 Top 10 dumb mistakes to avoid with C++ 11 smart pointers: http://www.acodersjourney.com/2016/05/top-10-dumb-mistakes-avoid-c-11-smart-pointers/
+
+Meaning of inverse transpose matrix transform on vectors:  https://computergraphics.stackexchange.com/questions/1502/why-is-the-transposed-inverse-of-the-model-view-matrix-used-to-transform-the-nor
