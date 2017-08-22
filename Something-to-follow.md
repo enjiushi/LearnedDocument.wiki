@@ -25,4 +25,6 @@ Meaning of inverse transpose matrix transform on vectors:  https://computergraph
 
 Deferred shading using bindless texture https://mynameismjp.wordpress.com/2016/03/25/bindless-texturing-for-deferred-rendering-and-decals/
 
+Latest deferred shading techs https://forum.beyond3d.com/threads/modern-textureless-deferred-rendering-techniques.57611/
+
 siggraph 2016 course http://advances.realtimerendering.com/s2016/index.html
