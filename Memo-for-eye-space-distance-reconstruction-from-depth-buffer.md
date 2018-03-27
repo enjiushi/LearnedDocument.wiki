@@ -4,7 +4,7 @@ Here are what I think correct:
 
 1. If you deal with non-linear depth in NDC space(Already transformed from windows space, like 2.0 * z - 1.0), then it's exactly the opposite process of non-linear depth generation.
 
-            ![](https://latex.codecogs.com/gif.latex?z_n%20%3D%20%28A*z_e%20&plus;%20B%29/-z_e)
+![](https://latex.codecogs.com/gif.latex?z_n%20%3D%20%28A*z_e%20&plus;%20B%29/-z_e)
 
    Note: z_e(eye space depth), z_n(NDC space non-linear depth)
    Then, we can extract z_e from:
