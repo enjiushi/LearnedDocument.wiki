@@ -30,3 +30,5 @@ Latest deferred shading techs https://forum.beyond3d.com/threads/modern-texturel
 siggraph 2016 course http://advances.realtimerendering.com/s2016/index.html
 
 Frame Analyze(LOD Dither): http://www.adriancourreges.com/blog/2015/11/02/gta-v-graphics-study/
+
+LOD Dither: https://digitalrune.github.io/DigitalRune-Documentation/html/fa431d48-b457-4c70-a590-d44b0840ab1e.htm
