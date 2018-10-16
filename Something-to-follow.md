@@ -28,3 +28,5 @@ Deferred shading using bindless texture https://mynameismjp.wordpress.com/2016/0
 Latest deferred shading techs https://forum.beyond3d.com/threads/modern-textureless-deferred-rendering-techniques.57611/
 
 siggraph 2016 course http://advances.realtimerendering.com/s2016/index.html
+
+Frame Analyze(LOD Dither): http://www.adriancourreges.com/blog/2015/11/02/gta-v-graphics-study/
